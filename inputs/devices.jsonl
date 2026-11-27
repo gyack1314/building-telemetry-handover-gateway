@@ -1,0 +1,18 @@
+{"received": 0, "kind": "connect", "source": "panel1", "data": {"session": "p1", "capacity_per_tick": 60}}
+{"received": 1, "kind": "connect", "source": "old-maint", "data": {"session": "o1", "capacity_per_tick": 35}}
+{"received": 2, "kind": "publish", "source": "a", "data": {"topic": "F1/ahu", "generation": 5, "epoch": 1, "seq": 1, "observed": 2, "kind": "state", "value": "normal", "bytes": 43}}
+{"received": 3, "kind": "publish", "source": "a", "data": {"topic": "F1/ahu", "generation": 5, "epoch": 1, "seq": 2, "observed": 3, "kind": "incident", "id": "issue-a17", "value": "service-required", "bytes": 81}}
+{"received": 4, "kind": "delivered", "source": "old-maint", "data": {"session": "o1", "notification": "issue-a17", "at": 4}}
+{"received": 5, "kind": "offline", "source": "old-maint", "data": {"session": "o1"}}
+{"received": 6, "kind": "publish", "source": "a", "data": {"topic": "F1/ahu", "generation": 5, "epoch": 1, "seq": 3, "observed": 6, "kind": "incident", "id": "issue-a18", "value": "stopped", "bytes": 88}}
+{"received": 7, "kind": "publish", "source": "c", "data": {"topic": "F2/fan", "generation": 3, "epoch": 1, "seq": 5, "observed": 7, "kind": "incident", "id": "issue-c7", "value": "stopped", "bytes": 105}}
+{"received": 9, "kind": "replace", "source": "desk", "data": {"topic": "F1/ahu", "device": "d", "generation": 6, "from": 9}}
+{"received": 10, "kind": "publish", "source": "d", "data": {"topic": "F1/ahu", "generation": 6, "epoch": 1, "seq": 1, "observed": 10, "kind": "state", "value": "testing", "bytes": 42}}
+{"received": 11, "kind": "handover", "source": "desk", "data": {"from": "old-maint", "to": "next-maint", "topics": ["F1/ahu"], "effective": 12, "receipt_until": 19}}
+{"received": 12, "kind": "connect", "source": "next-maint", "data": {"session": "n1", "capacity_per_tick": 40, "state_before_delta": true}}
+{"received": 13, "kind": "publish", "source": "d", "data": {"topic": "F1/ahu", "generation": 6, "epoch": 1, "seq": 2, "observed": 13, "kind": "state", "value": "running", "bytes": 42}}
+{"received": 14, "kind": "publish", "source": "a", "data": {"topic": "F1/ahu", "generation": 5, "epoch": 1, "seq": 4, "observed": 8, "kind": "incident", "id": "issue-a19", "value": "buffered", "bytes": 71}}
+{"received": 15, "kind": "resume", "source": "old-maint", "data": {"session": "o1", "capacity_per_tick": 58}}
+{"received": 16, "kind": "receipt", "source": "old-maint", "data": {"session": "o1", "notification": "issue-a17", "status": "checked"}}
+{"received": 20, "kind": "reconnect", "source": "panel2", "data": {"session": "p2", "capacity_per_tick": 72}}
+{"received": 21, "kind": "publish", "source": "d", "data": {"topic": "F1/ahu", "generation": 6, "epoch": 1, "seq": 3, "observed": 21, "kind": "incident", "id": "issue-d1", "value": "filter", "bytes": 62}}
